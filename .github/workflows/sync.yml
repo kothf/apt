@@ -48,14 +48,15 @@ jobs:
           OWNER: ${{ github.repository_owner }}
           SELF: ${{ github.event.repository.name }}
         run: |
+          set -E; trap 'echo "::error::Download step failed at: $BASH_COMMAND"' ERR
           mkdir -p "$RUNNER_TEMP/incoming"
           for page in 1 2 3 4 5; do
             gh api "users/$OWNER/repos?type=owner&per_page=100&page=$page" \
               --jq '.[] | select(.private == false and .archived == false) | .name'
           done | sort -u | while read -r repo; do
             [ "$repo" = "$SELF" ] && continue
-            gh api "repos/$OWNER/$repo/releases/latest" \
-              --jq '.assets[] | select(.name | endswith(".deb")) | .name' 2>/dev/null \
+            { gh api "repos/$OWNER/$repo/releases/latest" \
+              --jq '.assets[] | select(.name | endswith(".deb")) | .name' 2>/dev/null || true; } \
             | while read -r asset; do
                 echo "$repo: $asset"
                 gh release download --repo "$OWNER/$repo" --pattern "$asset" \
@@ -72,7 +73,8 @@ jobs:
           APT_REPO_WORKDIR: ${{ github.workspace }}
           GH_TOKEN: ${{ github.token }}
         run: |
-          printf '%s\n' "$APT_SIGNING_KEY" | gpg --batch --quiet --import
+          set -E; trap 'echo "::error::Publish step failed at: $BASH_COMMAND"' ERR
+          printf '%s\n' "$APT_SIGNING_KEY" | gpg --batch --pinentry-mode loopback --quiet --import
           git config user.name "github-actions[bot]"
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
           before="$(git rev-parse HEAD)"
