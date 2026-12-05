@@ -1,0 +1,48 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Origin: kothf apps
+Label: kothf apps
+Suite: stable
+Codename: stable
+Date: Sat, 05 Dec 2026 16:06:32 UTC
+Architectures: amd64 arm64
+Components: main
+Description: kothf apps
+MD5Sum:
+ 6f432df50790b695a64ae4cfda275111 1035 main/binary-amd64/Packages
+ cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-amd64/Packages.gz
+ 077bcc09c9129b473bacbcec38a988b3 113 main/binary-amd64/Release
+ 6f432df50790b695a64ae4cfda275111 1035 main/binary-arm64/Packages
+ cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-arm64/Packages.gz
+ ae8efe83e80df09f35ab75b59d5da1f9 113 main/binary-arm64/Release
+SHA1:
+ 665b1b082726f924d8e0c64dd42ac6098d826b84 1035 main/binary-amd64/Packages
+ 1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-amd64/Packages.gz
+ 2efea4ace2b942e0cf7bf5bfcb0a66688a4d83a2 113 main/binary-amd64/Release
+ 665b1b082726f924d8e0c64dd42ac6098d826b84 1035 main/binary-arm64/Packages
+ 1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-arm64/Packages.gz
+ 763114b97e67a1f3f1e5a227a983fcb6390e15f3 113 main/binary-arm64/Release
+SHA256:
+ 59949cea4e7f1fab32d6fac807b2f2c5513c796fc2e07bcba1a801f940890858 1035 main/binary-amd64/Packages
+ a309627c838c9e82020771e56d5f66a3e8bbe09c26d248d61e0cb26310c3479e 652 main/binary-amd64/Packages.gz
+ 6045f0a2d642fd2096e7b40041d2b726490f7685e743666416988c20a26f2a40 113 main/binary-amd64/Release
+ 59949cea4e7f1fab32d6fac807b2f2c5513c796fc2e07bcba1a801f940890858 1035 main/binary-arm64/Packages
+ a309627c838c9e82020771e56d5f66a3e8bbe09c26d248d61e0cb26310c3479e 652 main/binary-arm64/Packages.gz
+ 02a94d2a24730f85ea1cdf6213b676ac434b3f9954d153d68165ca87c13a26d7 113 main/binary-arm64/Release
+-----BEGIN PGP SIGNATURE-----
+
+iQIzBAEBCgAdFiEEJ0RIqONkVFTchZYt32Mk/Xz8GL4FAmsUNokACgkQ32Mk/Xz8
+GL6i0w/9HA8mnDnFVzN6hS+2MyXE2kvuSaNIjnTkwP1u47LQPkiqPHlGJ4eUwgts
+OgBoanObp4TkwnMPs023dH3tfa7YiikJCFgucbrw8yijyHBDFGS21e7/ZszwNPBl
+jnwjzbWns2SFWbkxEQwcalDokRMVmkECjczusBXLZCrIrWIT1G1i5JijTK64tbGD
+tbiDW6ae1SaKoQGZvwcuz2nUqOX02fg3DE9Ijgg9yeXieNQ0gsDmJ5wrm8Nwt24q
+pjoXjmpEemxT1u/jZFkpcpGFAYIRqWH1hKm95Wixx1qqF68v7qDhsconWeV067x2
+bT3UWm4n6UM/ErKdtyeYmkxxfgbVBU/gmnXTgClulEg97ifYKkyMfe55JqAIrm9j
+ScV0NbOmLSEvyr0J/R+A32CKFz4gKLIun40kNQXPTOuSywhaw9VK0zvde91y8kYh
+A0YQlixD9CUhBw8YAJNjSi8NaiibC1yCrLnqGY2NBdC0khrkeWnfBFcckpbvZUFQ
+sbS6nIu6es47eE/iBAbm1qpJwpyL5s6/4+s194cKqksahnoexP4S0rAfAv/5UEhJ
+r+8whotF1460GG5KZKjkPT4rSUMKAblsfajT1YLcP5KTpH78qcco/coucAqvFyun
+V3w2Ym67z9UgT1pwrBp3wKjiGXAq5vENS09NPY0CVhGizXdI57w=
+=SZbR
+-----END PGP SIGNATURE-----
