@@ -1,0 +1,86 @@
+name: Sync packages
+
+# Collects the .deb files attached to the latest release of every public repository
+# of this account and publishes them in this APT repository, signed.
+#
+# Secrets (Settings > Secrets and variables > Actions):
+#   APT_SIGNING_KEY         the signing key, from `scripts/apt-repo.sh backup-key`
+#   APT_SIGNING_PASSPHRASE  its passphrase
+
+on:
+  schedule:
+    - cron: "17 * * * *"   # hourly
+  workflow_dispatch:
+  repository_dispatch:
+    types: [publish]
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: apt-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Check secrets
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+        run: |
+          if [ -z "$APT_SIGNING_KEY" ]; then
+            echo "::error::Add the APT_SIGNING_KEY and APT_SIGNING_PASSPHRASE secrets first."
+            exit 1
+          fi
+
+      - name: Install tools
+        run: sudo apt-get update -q && sudo apt-get install -y -q reprepro
+
+      - name: Download .deb files from the latest releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          SELF: ${{ github.event.repository.name }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/incoming"
+          for page in 1 2 3 4 5; do
+            gh api "users/$OWNER/repos?type=owner&per_page=100&page=$page" \
+              --jq '.[] | select(.private == false and .archived == false) | .name'
+          done | sort -u | while read -r repo; do
+            [ "$repo" = "$SELF" ] && continue
+            gh api "repos/$OWNER/$repo/releases/latest" \
+              --jq '.assets[] | select(.name | endswith(".deb")) | .name' 2>/dev/null \
+            | while read -r asset; do
+                echo "$repo: $asset"
+                gh release download --repo "$OWNER/$repo" --pattern "$asset" \
+                  --dir "$RUNNER_TEMP/incoming" --clobber
+              done
+          done
+          ls -l "$RUNNER_TEMP/incoming"
+
+      - name: Publish
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+          APT_REPO_PASSPHRASE: ${{ secrets.APT_SIGNING_PASSPHRASE }}
+          APT_REPO_GIT: ${{ github.server_url }}/${{ github.repository }}.git
+          APT_REPO_WORKDIR: ${{ github.workspace }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          printf '%s\n' "$APT_SIGNING_KEY" | gpg --batch --quiet --import
+          git config user.name "github-actions[bot]"
+          git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
+          before="$(git rev-parse HEAD)"
+          shopt -s nullglob
+          debs=("$RUNNER_TEMP"/incoming/*.deb)
+          if [ ${#debs[@]} -eq 0 ]; then echo "No .deb files found in any release."; exit 0; fi
+          scripts/apt-repo.sh add "${debs[@]}"
+          if [ "$(git rev-parse HEAD)" != "$before" ]; then
+            # Pushes made with the workflow token don't start a Pages build by themselves.
+            gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || true
+          fi
