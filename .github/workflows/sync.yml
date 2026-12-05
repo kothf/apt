@@ -79,8 +79,18 @@ jobs:
           shopt -s nullglob
           debs=("$RUNNER_TEMP"/incoming/*.deb)
           if [ ${#debs[@]} -eq 0 ]; then echo "No .deb files found in any release."; exit 0; fi
-          scripts/apt-repo.sh add "${debs[@]}"
+          scripts/apt-repo.sh add --no-push "${debs[@]}"
           if [ "$(git rev-parse HEAD)" != "$before" ]; then
+            # The published files live in one "Site:" commit on top of the last ordinary commit
+            # (scripts, workflow), replaced at every sync: big packages (MöbiusCAD is ~20 MB a
+            # version, several versions a day) would otherwise pile up in the git history, while
+            # Pages only serves the current files. Pull requests still share history with main.
+            msg="$(git log -1 --format=%s)"
+            base="$(git log --first-parent --format='%H %s' "$before" | awk '$2 != "Site:" { print $1; exit }')"
+            git reset -q --soft "$base"
+            git commit -q -m "Site: $msg"
+            git push -q --force origin HEAD:main
+            echo "Published: $msg"
             # Pushes made with the workflow token don't start a Pages build by themselves.
             gh api -X POST "repos/${{ github.repository }}/pages/builds" --silent || true
           fi
