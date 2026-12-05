@@ -48,7 +48,14 @@ APT_REPO_WORKDIR="${APT_REPO_WORKDIR:-${XDG_CACHE_HOME:-$HOME/.cache}/apt-repo/$
 KEY_UID="${APT_REPO_LABEL} signing key"
 COMPONENT="${APT_REPO_COMPONENTS%% *}"   # packages go into the first component
 
-die() { echo "apt-repo: $*" >&2; exit 1; }
+die() {
+    [ -n "${GITHUB_ACTIONS:-}" ] && echo "::error::apt-repo: $*"
+    echo "apt-repo: $*" >&2; exit 1
+}
+if [ -n "${GITHUB_ACTIONS:-}" ]; then
+    set -E
+    trap 'echo "::error::apt-repo.sh line $LINENO failed: $BASH_COMMAND"' ERR
+fi
 info() { echo "==> $*"; }
 
 need_tools() {
