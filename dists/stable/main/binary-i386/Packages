@@ -1,0 +1,22 @@
+Package: catcap
+Version: 0.2.6
+Architecture: all
+Installed-Size: 392
+Depends: python3 (>= 3.10), python3-pyqt6, python3-pyqt6.qtsvg, python3-xlib
+Recommends: qt6-svg-plugins, qt6-image-formats-plugins, qt6-wayland, xdg-desktop-portal, xdg-desktop-portal-xapp | xdg-desktop-portal-gtk, xdg-utils, libglib2.0-bin
+Suggests: gnome-session-canberra
+Maintainer: CatCap contributors <noreply@github.com>
+Homepage: https://github.com/kothf/catcap
+Priority: optional
+Section: graphics
+Filename: pool/main/c/catcap/catcap_0.2.6_all.deb
+Size: 73316
+SHA256: eb17cace895f25f3bb69425b04f1ad1e65d5141c83de0332f093f5c9a179f902
+SHA1: 42d2bbe6a87a5485cb65f30678c6607653f1c7d9
+MD5sum: e1d94a94a477c7848d3d5fe85b7a26b9
+Description: Screenshot capture, annotation and library app
+ CatCap captures regions, windows or the whole screen, lets you annotate
+ captures with arrows, text, callouts, numbered steps, blur and more, and keeps
+ every capture in a searchable library with tags and collections.
+ Works on X11 and Wayland (through xdg-desktop-portal).
+

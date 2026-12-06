@@ -2,28 +2,37 @@ Origin: kothf apps
 Label: kothf apps
 Suite: stable
 Codename: stable
-Date: Sat, 05 Dec 2026 16:06:32 UTC
-Architectures: amd64 arm64
+Date: Sun, 06 Dec 2026 13:30:02 UTC
+Architectures: amd64 arm64 i386
 Components: main
 Description: kothf apps
 MD5Sum:
- 6f432df50790b695a64ae4cfda275111 1035 main/binary-amd64/Packages
- cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-amd64/Packages.gz
+ b6758709866dc9c266a329877dfd0486 2340 main/binary-amd64/Packages
+ 6bf04255882932f56aec44ecca4e41f4 1258 main/binary-amd64/Packages.gz
  077bcc09c9129b473bacbcec38a988b3 113 main/binary-amd64/Release
  6f432df50790b695a64ae4cfda275111 1035 main/binary-arm64/Packages
  cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-arm64/Packages.gz
  ae8efe83e80df09f35ab75b59d5da1f9 113 main/binary-arm64/Release
+ 6f432df50790b695a64ae4cfda275111 1035 main/binary-i386/Packages
+ cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-i386/Packages.gz
+ 0fd56d0c7cd282b8df16baab6c3f29e9 112 main/binary-i386/Release
 SHA1:
- 665b1b082726f924d8e0c64dd42ac6098d826b84 1035 main/binary-amd64/Packages
- 1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-amd64/Packages.gz
+ d7c72ecd61d4d3402c26a74fb3b37af02389ad0c 2340 main/binary-amd64/Packages
+ d778de81f28d505f9dc900554e01be9d60e1fc19 1258 main/binary-amd64/Packages.gz
  2efea4ace2b942e0cf7bf5bfcb0a66688a4d83a2 113 main/binary-amd64/Release
  665b1b082726f924d8e0c64dd42ac6098d826b84 1035 main/binary-arm64/Packages
  1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-arm64/Packages.gz
  763114b97e67a1f3f1e5a227a983fcb6390e15f3 113 main/binary-arm64/Release
+ 665b1b082726f924d8e0c64dd42ac6098d826b84 1035 main/binary-i386/Packages
+ 1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-i386/Packages.gz
+ 1a493482bf32f883f19dafe58271665b8486973e 112 main/binary-i386/Release
 SHA256:
- 59949cea4e7f1fab32d6fac807b2f2c5513c796fc2e07bcba1a801f940890858 1035 main/binary-amd64/Packages
- a309627c838c9e82020771e56d5f66a3e8bbe09c26d248d61e0cb26310c3479e 652 main/binary-amd64/Packages.gz
+ 25e4604607bf10acabb77502357845d62bee2fc65b5a67185eb2ce65b68bc5e8 2340 main/binary-amd64/Packages
+ 180850aa726ff757a512138e28a3b8f5ee46a3defefe78a314150937478cdb73 1258 main/binary-amd64/Packages.gz
  6045f0a2d642fd2096e7b40041d2b726490f7685e743666416988c20a26f2a40 113 main/binary-amd64/Release
  59949cea4e7f1fab32d6fac807b2f2c5513c796fc2e07bcba1a801f940890858 1035 main/binary-arm64/Packages
  a309627c838c9e82020771e56d5f66a3e8bbe09c26d248d61e0cb26310c3479e 652 main/binary-arm64/Packages.gz
  02a94d2a24730f85ea1cdf6213b676ac434b3f9954d153d68165ca87c13a26d7 113 main/binary-arm64/Release
+ 59949cea4e7f1fab32d6fac807b2f2c5513c796fc2e07bcba1a801f940890858 1035 main/binary-i386/Packages
+ a309627c838c9e82020771e56d5f66a3e8bbe09c26d248d61e0cb26310c3479e 652 main/binary-i386/Packages.gz
+ 681eeb017049bf13b9ed4684f5131f08998a7311a252560c3cd8e6f1cb528f51 112 main/binary-i386/Release
