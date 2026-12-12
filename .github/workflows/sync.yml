@@ -11,6 +11,11 @@ on:
   schedule:
     - cron: "17 * * * *"   # hourly
   workflow_dispatch:
+    inputs:
+      remove:
+        description: "Space-separated APT package names to remove (optional)"
+        required: false
+        default: ""
   repository_dispatch:
     types: [publish]
 
@@ -43,6 +48,7 @@ jobs:
         run: sudo apt-get update -q && sudo apt-get install -y -q reprepro
 
       - name: Download .deb files from the latest releases
+        if: ${{ !inputs.remove }}
         env:
           GH_TOKEN: ${{ github.token }}
           OWNER: ${{ github.repository_owner }}
@@ -72,16 +78,22 @@ jobs:
           APT_REPO_GIT: ${{ github.server_url }}/${{ github.repository }}.git
           APT_REPO_WORKDIR: ${{ github.workspace }}
           GH_TOKEN: ${{ github.token }}
+          REMOVE_PACKAGES: ${{ inputs.remove }}
         run: |
           set -E; trap 'echo "::error::Publish step failed at: $BASH_COMMAND"' ERR
           printf '%s\n' "$APT_SIGNING_KEY" | gpg --batch --pinentry-mode loopback --quiet --import
           git config user.name "github-actions[bot]"
           git config user.email "41898900+github-actions[bot]@users.noreply.github.com"
           before="$(git rev-parse HEAD)"
-          shopt -s nullglob
-          debs=("$RUNNER_TEMP"/incoming/*.deb)
-          if [ ${#debs[@]} -eq 0 ]; then echo "No .deb files found in any release."; exit 0; fi
-          scripts/apt-repo.sh add --no-push "${debs[@]}"
+          if [ -n "${REMOVE_PACKAGES// /}" ]; then
+            read -r -a pkgs <<< "$REMOVE_PACKAGES"
+            scripts/apt-repo.sh remove --no-push "${pkgs[@]}"
+          else
+            shopt -s nullglob
+            debs=("$RUNNER_TEMP"/incoming/*.deb)
+            if [ ${#debs[@]} -eq 0 ]; then echo "No .deb files found in any release."; exit 0; fi
+            scripts/apt-repo.sh add --no-push "${debs[@]}"
+          fi
           if [ "$(git rev-parse HEAD)" != "$before" ]; then
             # The published files live in one "Site:" commit on top of the last ordinary commit
             # (scripts, workflow), replaced at every sync: big packages (MöbiusCAD is ~20 MB a
