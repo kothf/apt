@@ -14,7 +14,18 @@ sudo apt update
 Or in one line: `wget -qO- https://kothf.github.io/apt/install.sh | sh`
 
 Then install a package, for example `sudo apt install catcap`.
+Updates arrive with `sudo apt update && sudo apt upgrade`.
+
+## How packages get here
+
+Every hour a GitHub Actions job takes the `.deb` files attached to the latest
+release of each public repository of the owner, signs the index and publishes it.
+To add an app: publish a GitHub release with its `.deb` attached. To publish right
+away, run the "Sync packages" workflow by hand from the Actions tab.
 
 ## Packages
 
 - catcap_0.2.6_all.deb
+- mobiuscad-doublecmd_1.929.0_amd64.deb
+- mobiuscad_1.933.0_amd64.deb
+- prefixcalc_0.1.0_amd64.deb

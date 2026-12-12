@@ -20,3 +20,57 @@ Description: Screenshot capture, annotation and library app
  every capture in a searchable library with tags and collections.
  Works on X11 and Wayland (through xdg-desktop-portal).
 
+Package: mobiuscad
+Version: 1.933.0
+Architecture: amd64
+Installed-Size: 59534
+Maintainer: Andrey Dumchin
+Homepage: https://aerocat.tech/tools/mobiuscad/
+Depends: shared-mime-info, libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: graphics
+Filename: pool/main/m/mobiuscad/mobiuscad_1.933.0_amd64.deb
+Size: 38095824
+SHA256: 5e2d7532097aa26960b9a4de3e46ee16ca8bb659147f9f198986a154b36bd25d
+SHA1: 9a8f74e69ee15ce10fe58dc78400543d3f0e4cdd
+MD5sum: 16a2ad2cc633031e8e02a60d932c300b
+Description: STEP viewer, parametric CAD and PCB viewer
+ MöbiusCAD opens STEP, IGES, BREP, STL and Gerber files, measures them, and models parts, assemblies and drawings. Everything runs on your computer.
+
+Package: mobiuscad-doublecmd
+Version: 1.929.0
+Architecture: amd64
+Maintainer: Andrey Dumchin <noreply@aerocat.tech>
+Installed-Size: 92
+Depends: libgtk2.0-0, librsvg2-2, libcairo2, zlib1g, libc6
+Enhances: doublecmd-gtk
+Homepage: https://aerocat.tech/tools/mobiuscad/
+Priority: optional
+Section: utils
+Filename: pool/main/m/mobiuscad-doublecmd/mobiuscad-doublecmd_1.929.0_amd64.deb
+Size: 23496
+SHA256: 20ac54882c5997358c32c943b8e95080cc6a12e855e56d11e0c71613dc0b0da6
+SHA1: b1f8feb9eb96ae2883acc2a45766f4db213e3144
+MD5sum: abf3e88ff4250150c4f6dffff5541235
+Description: MöbiusCAD parts, assemblies and drawings in Double Commander
+ A lister plugin for Double Commander (GTK2 build): F3 shows MöbiusCAD part and
+ assembly files as a shaded model you can turn and zoom, and drawings sheet by sheet.
+ Add /usr/lib/doublecmd/plugins/wlx/mobiuscad/mobiuscad.wlx under
+ Configuration > Options > Plugins > Viewer plugins.
+
+Package: prefixcalc
+Version: 0.1.0
+Architecture: amd64
+Installed-Size: 3998
+Maintainer: kothf
+Depends: libwebkit2gtk-4.1-0, libgtk-3-0
+Priority: optional
+Section: math
+Filename: pool/main/p/prefixcalc/prefixcalc_0.1.0_amd64.deb
+Size: 1793680
+SHA256: b07a6c53951d0f267f3863703f868dde25cc2b6259dd779887fa69a3d85e94e8
+SHA1: 37baf05b00943d51eb4ab59ccf2aafc8a742308b
+MD5sum: 09de560564963123cda1d9739bb51c2a
+Description: Engineering calculator with SI prefixes
+ Scientific calculator with natural display, SI-prefix calculator (10n*100k = 1m), programmer's calculator, math tools, circuit tools and a unit converter.
+
