@@ -21,42 +21,21 @@ Description: Screenshot capture, annotation and library app
  Works on X11 and Wayland (through xdg-desktop-portal).
 
 Package: mobiuscad
-Version: 1.933.0
+Version: 1.1007.0
 Architecture: amd64
-Installed-Size: 59534
+Installed-Size: 63185
 Maintainer: Andrey Dumchin
 Homepage: https://aerocat.tech/tools/mobiuscad/
 Depends: shared-mime-info, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: graphics
-Filename: pool/main/m/mobiuscad/mobiuscad_1.933.0_amd64.deb
-Size: 38095824
-SHA256: 5e2d7532097aa26960b9a4de3e46ee16ca8bb659147f9f198986a154b36bd25d
-SHA1: 9a8f74e69ee15ce10fe58dc78400543d3f0e4cdd
-MD5sum: 16a2ad2cc633031e8e02a60d932c300b
+Filename: pool/main/m/mobiuscad/mobiuscad_1.1007.0_amd64.deb
+Size: 40167950
+SHA256: b81a35223ed80fd7d62854a9a92b0b74328ad2ab47a96bc9e3b2608785903898
+SHA1: 92ff290d0debfcd554e0cdc4ab810c99092b8e3e
+MD5sum: d45bec4b23e9d8f2f2d6e3ded016533c
 Description: STEP viewer, parametric CAD and PCB viewer
  MöbiusCAD opens STEP, IGES, BREP, STL and Gerber files, measures them, and models parts, assemblies and drawings. Everything runs on your computer.
-
-Package: mobiuscad-doublecmd
-Version: 1.929.0
-Architecture: amd64
-Maintainer: Andrey Dumchin <noreply@aerocat.tech>
-Installed-Size: 92
-Depends: libgtk2.0-0, librsvg2-2, libcairo2, zlib1g, libc6
-Enhances: doublecmd-gtk
-Homepage: https://aerocat.tech/tools/mobiuscad/
-Priority: optional
-Section: utils
-Filename: pool/main/m/mobiuscad-doublecmd/mobiuscad-doublecmd_1.929.0_amd64.deb
-Size: 23496
-SHA256: 20ac54882c5997358c32c943b8e95080cc6a12e855e56d11e0c71613dc0b0da6
-SHA1: b1f8feb9eb96ae2883acc2a45766f4db213e3144
-MD5sum: abf3e88ff4250150c4f6dffff5541235
-Description: MöbiusCAD parts, assemblies and drawings in Double Commander
- A lister plugin for Double Commander (GTK2 build): F3 shows MöbiusCAD part and
- assembly files as a shaded model you can turn and zoom, and drawings sheet by sheet.
- Add /usr/lib/doublecmd/plugins/wlx/mobiuscad/mobiuscad.wlx under
- Configuration > Options > Plugins > Viewer plugins.
 
 Package: prefixcalc
 Version: 0.1.0

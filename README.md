@@ -26,6 +26,5 @@ away, run the "Sync packages" workflow by hand from the Actions tab.
 ## Packages
 
 - catcap_0.2.6_all.deb
-- mobiuscad-doublecmd_1.929.0_amd64.deb
-- mobiuscad_1.933.0_amd64.deb
+- mobiuscad_1.1007.0_amd64.deb
 - prefixcalc_0.1.0_amd64.deb
