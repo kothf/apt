@@ -20,43 +20,46 @@ Description: Screenshot capture, annotation and library app
  every capture in a searchable library with tags and collections.
  Works on X11 and Wayland (through xdg-desktop-portal).
 
+Package: isratv
+Version: 1.1.1
+Architecture: all
+Maintainer: Andrey Dumchin <kothf@users.noreply.github.com>
+Installed-Size: 628
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, libvlc5, vlc-plugin-base
+Recommends: gstreamer1.0-libav, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, vlc-plugin-video-output
+Suggests: ffmpeg
+Homepage: https://github.com/kothf/isratv
+Priority: optional
+Section: video
+Filename: pool/main/i/isratv/isratv_1.1.1_all.deb
+Size: 128596
+SHA256: 287644f1c1f3a84ddbcefb696752c53388045676ed8b7748896022c1b341a088
+SHA1: 43e3af2fde42f7fe17e24dafa37e8ce4b480c0b1
+MD5sum: db7003d461beedab612adfefbed737ba
+Description: Free, official Israeli live TV, driven like a TV remote
+ A fullscreen channel grid and player for the free live streams of Israeli
+ broadcasters: Kan 11, Kan 23, Makan 33, Keshet 12, Reshet 13, Channel 14,
+ i24NEWS (Hebrew, English, French, Arabic), Knesset, Channel 9, Hala TV,
+ Hidabroot, plus Культура (Russian documentaries and culture) and the music
+ channels RU.TV and Europa Plus TV, up to 1080p. Streams play in libVLC; Keshet 12 plays in its own
+ web player inside an embedded WebKit view. Most streams need an Israeli IP.
+
 Package: mobiuscad
-Version: 1.933.0
+Version: 1.1048.0
 Architecture: amd64
-Installed-Size: 59534
+Installed-Size: 63968
 Maintainer: Andrey Dumchin
 Homepage: https://aerocat.tech/tools/mobiuscad/
 Depends: shared-mime-info, libwebkit2gtk-4.1-0, libgtk-3-0
 Priority: optional
 Section: graphics
-Filename: pool/main/m/mobiuscad/mobiuscad_1.933.0_amd64.deb
-Size: 38095824
-SHA256: 5e2d7532097aa26960b9a4de3e46ee16ca8bb659147f9f198986a154b36bd25d
-SHA1: 9a8f74e69ee15ce10fe58dc78400543d3f0e4cdd
-MD5sum: 16a2ad2cc633031e8e02a60d932c300b
+Filename: pool/main/m/mobiuscad/mobiuscad_1.1048.0_amd64.deb
+Size: 40843244
+SHA256: c07ff5ff8bb4d61ba2c283230fce2bc3adef8fc5cafa19d9d706b4e35b24eec2
+SHA1: caf93533f3f23aae351a41bd84e7c95ec74509a2
+MD5sum: 3b73a02f8b2ca8bd9fbc8b4df997aabf
 Description: STEP viewer, parametric CAD and PCB viewer
  MöbiusCAD opens STEP, IGES, BREP, STL and Gerber files, measures them, and models parts, assemblies and drawings. Everything runs on your computer.
-
-Package: mobiuscad-doublecmd
-Version: 1.929.0
-Architecture: amd64
-Maintainer: Andrey Dumchin <noreply@aerocat.tech>
-Installed-Size: 92
-Depends: libgtk2.0-0, librsvg2-2, libcairo2, zlib1g, libc6
-Enhances: doublecmd-gtk
-Homepage: https://aerocat.tech/tools/mobiuscad/
-Priority: optional
-Section: utils
-Filename: pool/main/m/mobiuscad-doublecmd/mobiuscad-doublecmd_1.929.0_amd64.deb
-Size: 23496
-SHA256: 20ac54882c5997358c32c943b8e95080cc6a12e855e56d11e0c71613dc0b0da6
-SHA1: b1f8feb9eb96ae2883acc2a45766f4db213e3144
-MD5sum: abf3e88ff4250150c4f6dffff5541235
-Description: MöbiusCAD parts, assemblies and drawings in Double Commander
- A lister plugin for Double Commander (GTK2 build): F3 shows MöbiusCAD part and
- assembly files as a shaded model you can turn and zoom, and drawings sheet by sheet.
- Add /usr/lib/doublecmd/plugins/wlx/mobiuscad/mobiuscad.wlx under
- Configuration > Options > Plugins > Viewer plugins.
 
 Package: prefixcalc
 Version: 0.1.0

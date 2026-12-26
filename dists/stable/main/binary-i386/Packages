@@ -20,3 +20,27 @@ Description: Screenshot capture, annotation and library app
  every capture in a searchable library with tags and collections.
  Works on X11 and Wayland (through xdg-desktop-portal).
 
+Package: isratv
+Version: 1.1.1
+Architecture: all
+Maintainer: Andrey Dumchin <kothf@users.noreply.github.com>
+Installed-Size: 628
+Depends: python3 (>= 3.9), python3-gi, gir1.2-gtk-3.0, gir1.2-webkit2-4.1, libvlc5, vlc-plugin-base
+Recommends: gstreamer1.0-libav, gstreamer1.0-plugins-good, gstreamer1.0-plugins-bad, vlc-plugin-video-output
+Suggests: ffmpeg
+Homepage: https://github.com/kothf/isratv
+Priority: optional
+Section: video
+Filename: pool/main/i/isratv/isratv_1.1.1_all.deb
+Size: 128596
+SHA256: 287644f1c1f3a84ddbcefb696752c53388045676ed8b7748896022c1b341a088
+SHA1: 43e3af2fde42f7fe17e24dafa37e8ce4b480c0b1
+MD5sum: db7003d461beedab612adfefbed737ba
+Description: Free, official Israeli live TV, driven like a TV remote
+ A fullscreen channel grid and player for the free live streams of Israeli
+ broadcasters: Kan 11, Kan 23, Makan 33, Keshet 12, Reshet 13, Channel 14,
+ i24NEWS (Hebrew, English, French, Arabic), Knesset, Channel 9, Hala TV,
+ Hidabroot, plus Культура (Russian documentaries and culture) and the music
+ channels RU.TV and Europa Plus TV, up to 1080p. Streams play in libVLC; Keshet 12 plays in its own
+ web player inside an embedded WebKit view. Most streams need an Israeli IP.
+
