@@ -5,13 +5,13 @@ Origin: kothf apps
 Label: kothf apps
 Suite: stable
 Codename: stable
-Date: Sat, 12 Dec 2026 13:49:22 UTC
+Date: Fri, 01 Jan 2027 16:38:36 UTC
 Architectures: amd64 arm64 i386
 Components: main
 Description: kothf apps
 MD5Sum:
- 932d71cd47a7c5659853cc3827f68a19 3255 main/binary-amd64/Packages
- 89d32920d8f6325f9fcf2f640947bc2c 1605 main/binary-amd64/Packages.gz
+ 421810ede3d73fd3be619efff696a1fb 2342 main/binary-amd64/Packages
+ 53dabc562d8e7c0abb8a6045b55b2620 1258 main/binary-amd64/Packages.gz
  077bcc09c9129b473bacbcec38a988b3 113 main/binary-amd64/Release
  6f432df50790b695a64ae4cfda275111 1035 main/binary-arm64/Packages
  cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-arm64/Packages.gz
@@ -20,8 +20,8 @@ MD5Sum:
  cc6d2d051c10db4e8a1f52ec52d1f2a3 652 main/binary-i386/Packages.gz
  0fd56d0c7cd282b8df16baab6c3f29e9 112 main/binary-i386/Release
 SHA1:
- 66271d9b0bc22f3949d95208ef0fbc54368751a3 3255 main/binary-amd64/Packages
- 7e03214198107168a32748d2f58ededcb695da05 1605 main/binary-amd64/Packages.gz
+ a787042f1cbccd6f3e4daa34f1202ef3dd248694 2342 main/binary-amd64/Packages
+ c3062460919175a5ec47672a5bc1b5f6ce37cf3c 1258 main/binary-amd64/Packages.gz
  2efea4ace2b942e0cf7bf5bfcb0a66688a4d83a2 113 main/binary-amd64/Release
  665b1b082726f924d8e0c64dd42ac6098d826b84 1035 main/binary-arm64/Packages
  1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-arm64/Packages.gz
@@ -30,8 +30,8 @@ SHA1:
  1ae41f1863040f1efc5bd04b495ae51e3700a4a8 652 main/binary-i386/Packages.gz
  1a493482bf32f883f19dafe58271665b8486973e 112 main/binary-i386/Release
 SHA256:
- 7bdfeac5bacdc07391cd74559414db88d465381f0667acf32cc4b9d5240c79ae 3255 main/binary-amd64/Packages
- 084127af8791c26680e0de11b7039c417000ec008546762db538a350de76a4f7 1605 main/binary-amd64/Packages.gz
+ bbbae623a70048129c6df59ace4dd4796746fd41f46e60b1f9ae8d7884df15c3 2342 main/binary-amd64/Packages
+ 5707cab3779afadc0179a953b1a29faddd853e92d894c4e53afa26ad9b601e62 1258 main/binary-amd64/Packages.gz
  6045f0a2d642fd2096e7b40041d2b726490f7685e743666416988c20a26f2a40 113 main/binary-amd64/Release
  59949cea4e7f1fab32d6fac807b2f2c5513c796fc2e07bcba1a801f940890858 1035 main/binary-arm64/Packages
  a309627c838c9e82020771e56d5f66a3e8bbe09c26d248d61e0cb26310c3479e 652 main/binary-arm64/Packages.gz
@@ -41,17 +41,17 @@ SHA256:
  681eeb017049bf13b9ed4684f5131f08998a7311a252560c3cd8e6f1cb528f51 112 main/binary-i386/Release
 -----BEGIN PGP SIGNATURE-----
 
-iQIzBAEBCgAdFiEEJ0RIqONkVFTchZYt32Mk/Xz8GL4FAmsdUOIACgkQ32Mk/Xz8
-GL5j7RAAlc/eJj92OjRRZAxHopWAV9qdnNPGi8Qg6uf14yirPYIHnoy+gda5+MZA
-USRQ8eo8F4pIv5LtefH3EtVI6HMZR6qj0GRPFGf+wu+97Xy9tRkwb6u1nDWYT09O
-nfT1eGJxC2mUwHgxTITmuRmqvVl2iCi5s0KEUqDCtU28PPRUCX2dgQsuFoXgkv3r
-5JvJ6f7oU5sl98IcsX3adhFKo+kKsYl6mHRUJJolaBrybKI9xH6CBzvWGacvY+pQ
-aCp57rbIP9scEio4fwn4ITTGFqFs6/vpuUl/yGY0vHMspC0gYxbxZjN0o4I5w+pO
-LhCRDbHn4Nn2Rd64vJrCcxdWJLfwhwt6DKkz8vh75GY8rfFuJlr9Xm34UmePqFIU
-u/PhgNSZ0xrwU49SFJLzu/kY1jfXdX25U3gGwZQFCw6a7WSzoTGkJpM3Xtwza3A6
-uCMMyVHhig5NrtR70AwGnmrXBb9I60xPKLyMNdxhqCIR2+8xP8uNzl3LO2aloEJf
-AeUrKPAY+93QJwrrCUEDpYKhMSrJSQatajsU91SMXZjTn6sv7fORgReOmJxo1DEP
-7l1v01U2Gwk/PKB4LiJXI9FT+ARRTbUw+ujdh5v85/Kei/ruMQDJCL8WtjkN+l7A
-rNqaDBdtpz04lyfY8ZSC/I/mT8FTWvhiSqMxUxGcuyHYf0fqfJw=
-=Gdta
+iQIzBAEBCgAdFiEEJ0RIqONkVFTchZYt32Mk/Xz8GL4FAms31owACgkQ32Mk/Xz8
+GL6aXxAApRWJUkmGlE5eK/5dG+uz/VvTTDyUSHt8ua4uJZtJnUEbtceyFuc7RaPZ
+pL0FizJELZA3BUO96FhqmUcNIeJso/nGPKq4UxCTRnQmW+N0pboFapgGB2x1AC6w
+N4yvAjFBiHzEw+2k307e6Go0dXeieCvcAvuyHGr1G8nwX3lKfEcVxqb+kgKD2be6
+V7z6t6trk20X4PvhwleTz6YITMCCGz9yOZzh6KqF50+MVMgacPfGd8F6KUhTHuJR
+eFkCAir89in8rsk9KMzwSUbQMI8nTBa29E30+z17KHiu9pwDAy9xBLRLpS0Q9jru
+u84ysOzuyHqWY2Sm7TtP5x4dVx3egd9mesw4qdERvUcX9nFkAFP3gWN7O3nG6Phs
+j6aLucwfuhYefKX8y+gC7HSFMj2VXdjHfCaNWlouVpvnNVHkeL8iw9CFrtvUXbUz
+U/HD6Ga2TpWi80bTr+SUMHgB44hb86DmsRDxtmv7hffqisEusyelm0x5lJB0gVBn
+axu9LYaePR+63gCqfvYL5ScSlSetQj/P2kj/mYGBM8KqHVRye9sFUU2Z8SNgC7GT
+io3LL5yy6HilNdfImZTvI5h4IiFY1vd2nbPN+BL58WHJe8Up0sHw/3IskG0xHv1n
+aAxkh09BvLkK85hVztcBEF5Yo+HpObyRY1m2H8UqVt+pKuvWfOc=
+=zuhA
 -----END PGP SIGNATURE-----
